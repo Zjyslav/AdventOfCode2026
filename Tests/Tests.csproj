@@ -27,5 +27,11 @@
   <ItemGroup>
     <ProjectReference Include="../Advent/Advent.csproj" />
   </ItemGroup>
+	
+  <ItemGroup>
+    <None Update="Inputs\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
 
 </Project>
